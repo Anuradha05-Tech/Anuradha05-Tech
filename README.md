@@ -125,26 +125,20 @@ Always curious about **AI, software engineering, backend systems, and whatever i
 - 🚀 Interesting projects worth building
 
 ---
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Anuradha05-Tech&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=050505&title_color=C084FC&text_color=E5E7EB&icon_color=A78BFA&border_color=262626&hide_border=false"
-  />
-</p>
+## 📊 GitHub stats
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anuradha05-Tech&layout=compact&langs_count=8&bg_color=050505&title_color=C084FC&text_color=E5E7EB&border_color=262626&hide_border=false"
-  />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Anuradha05-Tech&show_icons=true&hide_rank=true&count_private=true&bg_color=050505&title_color=C084FC&text_color=E5E7EB&icon_color=A78BFA&border_color=262626" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anuradha05-Tech&layout=compact&hide_border=true&langs_count=6&bg_color=050505&title_color=C084FC&text_color=E5E7EB&border_color=262626" />
 </p>
 
+## 🔥 Streak stats
+
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Anuradha05-Tech&background=050505&border=262626&ring=C084FC&fire=A78BFA&currStreakLabel=C084FC&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=737373"
-  />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Anuradha05-Tech&theme=dark&background=050505&border=262626&stroke=262626&ring=C084FC&fire=A78BFA&currStreakLabel=E5E7EB&sideLabels=E5E7EB&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=6e7681" />
 </p>
+
+
 
 ---
 
