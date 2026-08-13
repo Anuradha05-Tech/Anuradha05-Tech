@@ -1,53 +1,36 @@
-<h1 align="center">Hi 👋, I'm Anuradha H</h1>
-
-<h3 align="center">
-AI & Data Science Student · Full-Stack Developer · AI/GenAI Builder
-</h3>
+<h1 align="center">Hey 👋, Anuradha here</h1>
 
 <p align="center">
-  <a href="https://github.com/Anuradha05-Tech">
-    <img src="https://img.shields.io/badge/GitHub-Anuradha05--Tech-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <strong>AI & Data Science Student · Full-Stack Developer · AI/GenAI Builder</strong>
+</p>
+
+<p align="center">
   <a href="https://linkedin.com/in/anuradhah">
-    <img src="https://img.shields.io/badge/LinkedIn-Anuradha%20H-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-C084FC?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D0D"/>
   </a>
   <a href="mailto:anuradhah083@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-Contact-A78BFA?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D0D0D"/>
+  </a>
+  <a href="https://github.com/Anuradha05-Tech">
+    <img src="https://img.shields.io/badge/GitHub-Explore-E5E7EB?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Anuradha05-Tech&label=Profile%20Views&color=8B5CF6&style=flat-square" />
-  <img src="https://img.shields.io/github/followers/Anuradha05-Tech?label=Followers&style=flat-square&color=6366F1" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:111111,100:312E81&height=110&section=header"/>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm an **Artificial Intelligence & Data Science undergraduate at M.S. Ramaiah Institute of Technology, Bangalore**, passionate about building practical software products at the intersection of **AI and full-stack engineering**.
+I'm an **AI & Data Science student who genuinely enjoys building things** — from full-stack applications to experiments with LLMs, RAG, and intelligent agents.
 
-- 🎓 B.E. Artificial Intelligence & Data Science — **MSRIT**
-- 📈 CGPA: **9.49 / 10**
-- 🧠 Currently focused on **AI Engineering, GenAI & Agentic AI**
-- 💻 Strong interest in **Full-Stack Development & Backend Engineering**
-- 🤖 Building applications using **LLMs, LangChain & LangGraph**
-- 🚀 Experienced in taking projects from **idea → development → deployment**
-- 🔧 Interested in scalable systems, product engineering and developer tools
-- 🏆 Core Member — Developer Students Club, MSRIT
-- 🌐 Google Student Ambassador Program Participant
+I like building things that are slightly beyond what I know, then figuring out how to make them work.
 
-### Currently Open To
+Most of my learning happens by **building, breaking, debugging, and rebuilding**. 🚀
 
-- AI / ML Internships
-- Software Engineering Internships
-- Full-Stack Development Internships
-- GenAI / Agentic AI Opportunities
-- Open-source collaboration
+Always curious about **AI, software engineering, backend systems, and whatever interesting problem I can build next.**
 
 ---
 
@@ -56,327 +39,140 @@ I'm an **Artificial Intelligence & Data Science undergraduate at M.S. Ramaiah In
 ### Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,js,python,cpp,c" />
+  <img src="https://skillicons.dev/icons?i=java,python,js,cpp,c&theme=dark" />
 </p>
 
 ### Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite" />
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,vite&theme=dark" />
 </p>
 
 ### Backend & Databases
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma&theme=dark" />
 </p>
 
 ### AI / GenAI
 
 <p>
-<img src="https://skillicons.dev/icons?i=python" />
+  <img src="https://img.shields.io/badge/OpenAI-LLM%20Applications-C084FC?style=flat-square&logo=openai&logoColor=white&labelColor=111111"/>
+  <img src="https://img.shields.io/badge/Groq-LLaMA%20Inference-A78BFA?style=flat-square&labelColor=111111"/>
+  <img src="https://img.shields.io/badge/LangChain-LLM%20Engineering-D8B4FE?style=flat-square&labelColor=111111"/>
+  <img src="https://img.shields.io/badge/LangGraph-Agentic%20AI-8B5CF6?style=flat-square&labelColor=111111"/>
 </p>
 
-`OpenAI API` · `Groq API` · `LangChain` · `LangGraph` · `Prompt Engineering` · `Machine Learning`
-
-### Cloud, DevOps & Tools
+### Tools & Infrastructure
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,docker" />
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vercel,docker&theme=dark" />
 </p>
 
-`Render` · `Stripe` · `Inngest` · `REST APIs`
+`REST APIs` · `Stripe` · `Inngest` · `Render`
 
 ---
 
 ## 🤖 AI / ML Expertise
 
-| Domain | Proficiency | Focus |
-|---|---|---|
-| Generative AI | Advanced Beginner | LLM APIs, prompt engineering, AI applications |
-| Agentic AI | Intermediate | LangGraph, LangChain, multi-agent workflows |
-| LLM Integration | Intermediate | OpenAI, Groq / LLaMA, structured prompting |
-| Machine Learning | Intermediate | Supervised & unsupervised learning |
-| AI Application Development | Intermediate | Production-oriented AI products |
-| Backend AI Integration | Intermediate | REST APIs, orchestration, persistence |
+<table>
+  <tr>
+    <th>Domain</th>
+    <th>Proficiency</th>
+    <th>Details</th>
+  </tr>
+  <tr>
+    <td>Generative AI</td>
+    <td>Intermediate</td>
+    <td>LLM APIs, prompt engineering, AI applications</td>
+  </tr>
+  <tr>
+    <td>Agentic AI</td>
+    <td>Intermediate</td>
+    <td>LangGraph, LangChain, agent workflows</td>
+  </tr>
+  <tr>
+    <td>LLM Integration</td>
+    <td>Intermediate</td>
+    <td>OpenAI, Groq / LLaMA, structured prompting</td>
+  </tr>
+  <tr>
+    <td>Retrieval Augmented Generation</td>
+    <td>Intermediate</td>
+    <td>RAG pipelines and LLM-powered retrieval</td>
+  </tr>
+  <tr>
+    <td>Machine Learning</td>
+    <td>Intermediate</td>
+    <td>Supervised & unsupervised learning</td>
+  </tr>
+  <tr>
+    <td>AI Application Development</td>
+    <td>Intermediate</td>
+    <td>Building practical AI-powered applications</td>
+  </tr>
+</table>
 
 ---
 
-## 🚀 Featured Projects
+## 🎯 Currently Open To
 
-<details>
-<summary><strong>Prompt2Web — AI-Powered Website Builder</strong></summary>
-
-### Prompt2Web
-
-An AI-powered platform that converts natural-language prompts into multi-section website layouts in real time.
-
-| Category | Details |
-|---|---|
-| Stack | React.js · Node.js · Express.js · Prisma · Neon PostgreSQL · OpenAI |
-| AI | OpenAI API + engineered system prompts |
-| Backend | RESTful Node.js / Express architecture |
-| Database | PostgreSQL + Prisma ORM |
-| Deployment | Vercel |
-| Focus | AI generation · Full-stack architecture · Project persistence |
-
-**Key Engineering Work**
-
-- Built the application end-to-end as the sole developer.
-- Designed REST APIs for prompt orchestration and project management.
-- Integrated OpenAI for AI-generated website structures.
-- Designed relational schemas for prompts, generated outputs and session history.
-- Implemented project persistence to support iterative editing and versioning.
-
-<a href="https://github.com/Anuradha05-Tech">
-<img src="https://img.shields.io/badge/Repository-View%20Project-8B5CF6?style=for-the-badge&logo=github"/>
-</a>
-
-</details>
-
-<details>
-<summary><strong>SharkTank-AI — AI Startup Pitch Evaluator</strong></summary>
-
-### SharkTank-AI
-
-A full-stack AI application that evaluates startup pitches through investor personas and multi-round negotiation.
-
-| Category | Details |
-|---|---|
-| Stack | React.js · Node.js · Express.js · Tailwind CSS |
-| AI | Groq API · LLaMA |
-| Architecture | Full-stack REST application |
-| State | React custom hooks |
-| Deployment | Render |
-| Focus | LLM applications · Negotiation · AI personas |
-
-**Key Engineering Work**
-
-- Built investor personas with distinct evaluation criteria.
-- Integrated Groq API for low-latency LLM inference.
-- Engineered prompts to maintain consistent investor behavior.
-- Implemented multi-turn negotiation state.
-- Preserved pitch context across conversation turns without backend sessions.
-
-<a href="https://github.com/Anuradha05-Tech">
-<img src="https://img.shields.io/badge/Repository-View%20Project-8B5CF6?style=for-the-badge&logo=github"/>
-</a>
-
-</details>
-
-<details>
-<summary><strong>CineVerse — Full-Stack Movie Ticket Booking Platform</strong></summary>
-
-### CineVerse
-
-A full-stack movie ticket booking platform supporting discovery, real-time seat selection, payments and automated email confirmations.
-
-| Category | Details |
-|---|---|
-| Stack | MongoDB · Express.js · React.js · Node.js |
-| Payments | Stripe |
-| Background Jobs | Inngest |
-| Email | Nodemailer |
-| Deployment | Vercel |
-| Focus | Full-stack engineering · Payments · Concurrency |
-
-**Key Engineering Work**
-
-- Built end-to-end movie discovery and booking workflows.
-- Implemented real-time seat selection.
-- Added server-side validation to prevent seat conflicts.
-- Integrated Stripe payment processing.
-- Implemented Stripe webhook handling for reliable booking status updates.
-- Added automated email confirmations through background jobs.
-
-<a href="https://cineverse-blue.vercel.app">
-<img src="https://img.shields.io/badge/Live%20Demo-CineVerse-6366F1?style=for-the-badge&logo=vercel"/>
-</a>
-
-</details>
-
-<details>
-<summary><strong>Comply AI — Multi-Agent Compliance System</strong></summary>
-
-### Comply AI
-
-A multi-agent compliance system developed during a 24-hour hackathon.
-
-| Category | Details |
-|---|---|
-| Stack | React.js · Node.js |
-| Agent Framework | LangGraph · LangChain |
-| LLM | OpenAI GPT-4o-mini |
-| Database | DynamoDB |
-| Focus | Multi-Agent AI · Compliance · Risk Analysis |
-
-**Key Engineering Work**
-
-- Designed a multi-agent workflow using LangGraph.
-- Analyzed compliance violations.
-- Assigned risk levels to identified violations.
-- Generated AI-driven explanations.
-- Integrated persistent storage through DynamoDB.
-
-</details>
-
-<details>
-<summary><strong>Scamurai — Real-Time Scam Call Detection</strong></summary>
-
-### Scamurai
-
-A real-time scam call detection system developed during a 36-hour hackathon.
-
-| Category | Details |
-|---|---|
-| Frontend | React.js |
-| Backend | Python · FastAPI |
-| Speech-to-Text | Whisper |
-| Communication | Exotel |
-| Focus | AI · Voice Processing · Scam Detection |
-
-**Key Engineering Work**
-
-- Designed a system for detecting suspicious phone conversations.
-- Used Whisper for speech-to-text processing.
-- Built the backend using FastAPI.
-- Explored detection of human, AI-generated and deepfake calls.
-
-</details>
-
----
-
-## 💼 Experience
-
-### Project Intern — Viriva AI
-
-**Bangalore · Jan 2026 – May 2026**
-
-Worked on live AI/research products, contributing directly to frontend reliability, product features and data logic.
-
-- Diagnosed and fixed critical frontend issues affecting research workflows.
-- Implemented recipe edit/delete functionality.
-- Fixed macronutrient calculation logic.
-- Integrated NIN RDA reference values.
-- Resolved meal-plan PDF layout issues.
-- Triaged and resolved user-reported UI, UX and data issues.
-- Improved alternative food handling and serving-size normalization.
-
-**Skills:** `React.js` `JavaScript` `REST APIs` `Debugging` `Product Engineering`
-
----
-
-## 🏆 Achievements & Activities
-
-| Recognition | Details |
-|---|---|
-| 🎓 Academic Performance | CGPA 9.49/10 with semester progression of 9.15 → 9.60 → 9.71 |
-| 🚀 AI Projects | Independently built and shipped 3 full-stack applications |
-| 🤖 AI Integration | Built 2 AI-powered products using OpenAI and Groq APIs |
-| 🧠 Hackathon | Built Comply AI — multi-agent compliance system using LangGraph |
-| 🛡️ Hackathon | Built Scamurai — real-time scam call detection system |
-| 🏫 Student Community | Core Member — Developer Students Club, MSRIT |
-| 🌐 Google | Google Student Ambassador Program Participant |
-| 📊 Kaggle | Machine Learning Certificate — December 2025 |
-
----
-
-## 📜 Certifications
-
-### Kaggle
-
-`Machine Learning Certificate — December 2025`
-
-Supervised and unsupervised machine learning pathway.
-
----
-
-## 💻 Coding & Developer Profiles
-
-<p align="center">
-
-<a href="https://github.com/Anuradha05-Tech">
-<img src="https://img.shields.io/badge/GitHub-Anuradha05--Tech-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-DSA-F7F7F7?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Practice-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-</p>
+- 💻 Software Engineering Internships
+- 🤖 AI / ML Internships
+- 🧠 GenAI & Agentic AI Opportunities
+- 🌐 Full-Stack Development
+- 🌱 Open Source Collaboration
+- 🚀 Interesting projects worth building
 
 ---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Anuradha05-Tech&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Anuradha05-Tech&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=050505&title_color=C084FC&text_color=E5E7EB&icon_color=A78BFA&border_color=262626&hide_border=false"
+  />
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Anuradha05-Tech&theme=tokyonight&hide_border=true"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anuradha05-Tech&layout=compact&langs_count=8&bg_color=050505&title_color=C084FC&text_color=E5E7EB&border_color=262626&hide_border=false"
+  />
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anuradha05-Tech&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img
+    src="https://streak-stats.demolab.com?user=Anuradha05-Tech&background=050505&border=262626&ring=C084FC&fire=A78BFA&currStreakLabel=C084FC&sideLabels=E5E7EB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=737373"
+  />
 </p>
 
 ---
 
-## 🏅 GitHub Trophies
+## 📈 Contribution Graph
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Anuradha05-Tech&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5"/>
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=Anuradha05-Tech&bg_color=050505&color=C084FC&line=7C3AED&point=E9D5FF&area_color=312E81&area=true&hide_border=true"
+  />
 </p>
 
 ---
 
-## 📈 Contribution Activity
+## 🤝 Let's Connect
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Anuradha05-Tech&theme=tokyo-night&hide_border=true"/>
+  <a href="https://linkedin.com/in/anuradhah">
+    <img src="https://img.shields.io/badge/LinkedIn-Anuradha%20H-C084FC?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D0D0D"/>
+  </a>
+  <a href="mailto:anuradhah083@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-A78BFA?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D0D0D"/>
+  </a>
 </p>
-
----
-
-## 🐍 Contribution Snake
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Anuradha05-Tech/Anuradha05-Tech/output/github-contribution-grid-snake.svg"/>
+  <i>Curious mind. Constantly building. Always learning.</i>
 </p>
 
----
-
-## 🎯 Current Focus
-
-```yaml
-Learning:
-  - System Design
-  - Advanced Data Structures & Algorithms
-  - Agentic AI
-  - LangGraph
-  - Backend Architecture
-
-Building:
-  - AI-powered applications
-  - Multi-agent systems
-  - Full-stack products
-  - Developer-focused AI tools
-
-Exploring:
-  - LLM systems
-  - AI Agents
-  - RAG architectures
-  - Scalable backend systems
-  - Production AI engineering
-
-Open To:
-  - Software Engineering Internships
-  - AI/ML Internships
-  - GenAI Opportunities
-  - Full-Stack Development
-  - Open Source Collaboration
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:111111,100:050505&height=90&section=footer"/>
+</p>
