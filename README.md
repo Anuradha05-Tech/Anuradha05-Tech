@@ -71,49 +71,6 @@ Always curious about **AI, software engineering, backend systems, and whatever i
 
 `REST APIs` · `Stripe` · `Inngest` · `Render`
 
----
-
-## 🤖 AI / ML Expertise
-
-<table>
-  <tr>
-    <th>Domain</th>
-    <th>Proficiency</th>
-    <th>Details</th>
-  </tr>
-  <tr>
-    <td>Generative AI</td>
-    <td>Intermediate</td>
-    <td>LLM APIs, prompt engineering, AI applications</td>
-  </tr>
-  <tr>
-    <td>Agentic AI</td>
-    <td>Intermediate</td>
-    <td>LangGraph, LangChain, agent workflows</td>
-  </tr>
-  <tr>
-    <td>LLM Integration</td>
-    <td>Intermediate</td>
-    <td>OpenAI, Groq / LLaMA, structured prompting</td>
-  </tr>
-  <tr>
-    <td>Retrieval Augmented Generation</td>
-    <td>Intermediate</td>
-    <td>RAG pipelines and LLM-powered retrieval</td>
-  </tr>
-  <tr>
-    <td>Machine Learning</td>
-    <td>Intermediate</td>
-    <td>Supervised & unsupervised learning</td>
-  </tr>
-  <tr>
-    <td>AI Application Development</td>
-    <td>Intermediate</td>
-    <td>Building practical AI-powered applications</td>
-  </tr>
-</table>
-
----
 
 ## 🎯 Currently Open To
 
